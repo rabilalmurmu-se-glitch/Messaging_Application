@@ -1,16 +1,28 @@
-import { Link } from 'expo-router';
-import { StyleSheet } from 'react-native';
-
-import { ThemedText } from '@/components/themed-text';
-import { ThemedView } from '@/components/themed-view';
+import { ThemedView } from "@/components/themed-view";
+import { getToken } from "@/utils/auth-storage";
+import { useRouter } from "expo-router";
+import { useEffect } from "react";
+import { StyleSheet } from "react-native";
+import { Fold } from "react-native-animated-spinkit";
 
 export default function ModalScreen() {
+  const router = useRouter();
+  useEffect(() => {
+    const initializeApp = async () => {
+      const token = await getToken();
+      setTimeout(() => {
+        if (token) {
+          router.replace("/(tabs)");
+        } else {
+          router.replace("/welcome");
+        }
+      }, 1000);
+    };
+    initializeApp();
+  }, []);
   return (
     <ThemedView style={styles.container}>
-      <ThemedText type="title">This is a modal</ThemedText>
-      <Link href="/" dismissTo style={styles.link}>
-        <ThemedText type="link">Go to home screen</ThemedText>
-      </Link>
+      <Fold size={30} color="#df3f00ff" />
     </ThemedView>
   );
 }
@@ -18,8 +30,8 @@ export default function ModalScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    alignItems: 'center',
-    justifyContent: 'center',
+    alignItems: "center",
+    justifyContent: "center",
     padding: 20,
   },
   link: {

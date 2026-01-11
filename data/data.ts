@@ -1,0 +1,246 @@
+export const chatsData = [
+  {
+    id: "1",
+    name: "John Doe",
+    lastMessage: "Hey, are you coming today?",
+    time: "10:24 AM",
+    unread: 2,
+  },
+  {
+    id: "2",
+    name: "Design Team",
+    lastMessage: "New UI mockups shared",
+    time: "Yesterday",
+    unread: 0,
+  },
+  {
+    id: "3",
+    name: "Mom ❤️",
+    lastMessage: "Call me when free",
+    time: "Mon",
+    unread: 1,
+  },
+  {
+    id: "4",
+    name: "Alex Johnson",
+    lastMessage: "Let’s catch up soon",
+    time: "9:12 AM",
+    unread: 0,
+  },
+  {
+    id: "5",
+    name: "Product Squad",
+    lastMessage: "Sprint planning at 4 PM",
+    time: "8:45 AM",
+    unread: 3,
+  },
+  {
+    id: "6",
+    name: "Emma Watson",
+    lastMessage: "Thanks! Got it 👍",
+    time: "Yesterday",
+    unread: 0,
+  },
+  {
+    id: "7",
+    name: "Marketing Team",
+    lastMessage: "Campaign draft is ready",
+    time: "Yesterday",
+    unread: 5,
+  },
+  {
+    id: "8",
+    name: "Dad",
+    lastMessage: "Reached home safely",
+    time: "Sun",
+    unread: 0,
+  },
+  {
+    id: "9",
+    name: "UI/UX Group",
+    lastMessage: "New Figma link shared",
+    time: "Sun",
+    unread: 2,
+  },
+  {
+    id: "10",
+    name: "Rahul",
+    lastMessage: "Can you review this?",
+    time: "Sat",
+    unread: 1,
+  },
+  {
+    id: "11",
+    name: "Support Team",
+    lastMessage: "Ticket #3421 resolved",
+    time: "Fri",
+    unread: 0,
+  },
+  {
+    id: "12",
+    name: "Sophie",
+    lastMessage: "😂😂",
+    time: "Fri",
+    unread: 0,
+  },
+  {
+    id: "13",
+    name: "Dev Backend",
+    lastMessage: "API deployed to staging",
+    time: "Thu",
+    unread: 4,
+  },
+  {
+    id: "14",
+    name: "HR",
+    lastMessage: "Please submit your docs",
+    time: "Thu",
+    unread: 0,
+  },
+  {
+    id: "15",
+    name: "Arjun",
+    lastMessage: "On my way 🚗",
+    time: "Wed",
+    unread: 2,
+  },
+  {
+    id: "16",
+    name: "Family Group",
+    lastMessage: "Dinner plan tonight?",
+    time: "Wed",
+    unread: 6,
+  },
+  {
+    id: "17",
+    name: "Finance",
+    lastMessage: "Invoice approved",
+    time: "Tue",
+    unread: 0,
+  },
+  {
+    id: "18",
+    name: "Nina",
+    lastMessage: "See you tomorrow!",
+    time: "Tue",
+    unread: 0,
+  },
+  {
+    id: "19",
+    name: "Startup Founders",
+    lastMessage: "Pitch deck updated",
+    time: "Mon",
+    unread: 3,
+  },
+  {
+    id: "20",
+    name: "Rohit",
+    lastMessage: "Meeting rescheduled",
+    time: "Mon",
+    unread: 0,
+  },
+  {
+    id: "21",
+    name: "QA Team",
+    lastMessage: "Found few edge cases",
+    time: "Sun",
+    unread: 2,
+  },
+  {
+    id: "22",
+    name: "Ananya",
+    lastMessage: "Good night 🌙",
+    time: "Sun",
+    unread: 0,
+  },
+  {
+    id: "23",
+    name: "Community",
+    lastMessage: "Welcome new members!",
+    time: "Sat",
+    unread: 7,
+  },
+];
+
+export const storiesData = [
+  { id: "1", name: "Your Story", image: null, isOwn: true },
+
+  { id: "2", name: "John", image: "https://i.pravatar.cc/150?img=1", viewed: false },
+  { id: "3", name: "Emma", image: "https://i.pravatar.cc/150?img=2", viewed: true },
+  { id: "4", name: "Alex", image: "https://i.pravatar.cc/150?img=3", viewed: false },
+  { id: "5", name: "Design Team", image: "https://i.pravatar.cc/150?img=4", viewed: true },
+
+  { id: "6", name: "Sophia", image: "https://i.pravatar.cc/150?img=5", viewed: false },
+  { id: "7", name: "Michael", image: "https://i.pravatar.cc/150?img=6", viewed: true },
+  { id: "8", name: "Olivia", image: "https://i.pravatar.cc/150?img=7", viewed: false },
+  { id: "9", name: "David", image: "https://i.pravatar.cc/150?img=8", viewed: true },
+  { id: "10", name: "Sarah", image: "https://i.pravatar.cc/150?img=9", viewed: false },
+
+  { id: "11", name: "Rahul", image: "https://i.pravatar.cc/150?img=10", viewed: true },
+  { id: "12", name: "Ananya", image: "https://i.pravatar.cc/150?img=11", viewed: false },
+  { id: "13", name: "Chris", image: "https://i.pravatar.cc/150?img=12", viewed: true },
+  { id: "14", name: "Priya", image: "https://i.pravatar.cc/150?img=13", viewed: false },
+  { id: "15", name: "Daniel", image: "https://i.pravatar.cc/150?img=14", viewed: true },
+
+  { id: "16", name: "Jessica", image: "https://i.pravatar.cc/150?img=15", viewed: false },
+  { id: "17", name: "Arjun", image: "https://i.pravatar.cc/150?img=16", viewed: true },
+  { id: "18", name: "Marketing", image: "https://i.pravatar.cc/150?img=17", viewed: false },
+  { id: "19", name: "Robert", image: "https://i.pravatar.cc/150?img=18", viewed: true },
+  { id: "20", name: "Nina", image: "https://i.pravatar.cc/150?img=19", viewed: false },
+
+  { id: "21", name: "UI Squad", image: "https://i.pravatar.cc/150?img=20", viewed: true },
+  { id: "22", name: "Kevin", image: "https://i.pravatar.cc/150?img=21", viewed: false },
+  { id: "23", name: "Lisa", image: "https://i.pravatar.cc/150?img=22", viewed: true },
+  { id: "24", name: "Aman", image: "https://i.pravatar.cc/150?img=23", viewed: false },
+  { id: "25", name: "Startup Team", image: "https://i.pravatar.cc/150?img=24", viewed: true },
+];
+
+export const myStories = [
+  {
+    id: "1",
+    image: "https://picsum.photos/200/300?1",
+    time: "Today, 9:30 AM",
+    views: 24,
+  },
+  {
+    id: "2",
+    image: "https://picsum.photos/200/300?2",
+    time: "Yesterday, 7:10 PM",
+    views: 58,
+  },
+  {
+    id: "3",
+    image: "https://picsum.photos/200/300?3",
+    time: "Yesterday, 1:45 PM",
+    views: 12,
+  },
+];
+
+// data.ts
+export const storyViewers = [
+  {
+    id: "1",
+    name: "John Doe",
+    image: "https://i.pravatar.cc/150?img=11",
+    time: "10 min ago",
+  },
+  {
+    id: "2",
+    name: "Emma",
+    image: "https://i.pravatar.cc/150?img=12",
+    time: "30 min ago",
+  },
+  {
+    id: "3",
+    name: "Alex",
+    image: "https://i.pravatar.cc/150?img=13",
+    time: "1 hour ago",
+  },
+  {
+    id: "4",
+    name: "Design Team",
+    image: "https://i.pravatar.cc/150?img=14",
+    time: "2 hours ago",
+  },
+];
+
